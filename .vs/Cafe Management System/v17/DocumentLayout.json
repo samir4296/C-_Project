@@ -1,0 +1,199 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\Downloads\\Cafe Management System 1 1\\Cafe Management System\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8C0787F6-1E5B-4305-B1DA-F2C94AD7C4CA}|Cafe Management System\\Cafe Management System.csproj|C:\\Users\\USER\\Downloads\\Cafe Management System 1 1\\Cafe Management System\\cafe management system\\ui\\menu management.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8C0787F6-1E5B-4305-B1DA-F2C94AD7C4CA}|Cafe Management System\\Cafe Management System.csproj|solutionrelative:cafe management system\\ui\\menu management.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C0787F6-1E5B-4305-B1DA-F2C94AD7C4CA}|Cafe Management System\\Cafe Management System.csproj|c:\\users\\user\\downloads\\cafe management system 1 1\\cafe management system\\cafe management system\\place order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8C0787F6-1E5B-4305-B1DA-F2C94AD7C4CA}|Cafe Management System\\Cafe Management System.csproj|solutionrelative:cafe management system\\place order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C0787F6-1E5B-4305-B1DA-F2C94AD7C4CA}|Cafe Management System\\Cafe Management System.csproj|c:\\users\\user\\downloads\\cafe management system 1 1\\cafe management system\\cafe management system\\ui\\menu management.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C0787F6-1E5B-4305-B1DA-F2C94AD7C4CA}|Cafe Management System\\Cafe Management System.csproj|solutionrelative:cafe management system\\ui\\menu management.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C0787F6-1E5B-4305-B1DA-F2C94AD7C4CA}|Cafe Management System\\Cafe Management System.csproj|C:\\Users\\USER\\Downloads\\Cafe Management System 1 1\\Cafe Management System\\cafe management system\\ui\\empmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8C0787F6-1E5B-4305-B1DA-F2C94AD7C4CA}|Cafe Management System\\Cafe Management System.csproj|solutionrelative:cafe management system\\ui\\empmanagement.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C0787F6-1E5B-4305-B1DA-F2C94AD7C4CA}|Cafe Management System\\Cafe Management System.csproj|c:\\users\\user\\downloads\\cafe management system 1 1\\cafe management system\\cafe management system\\ui\\empmanagement.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C0787F6-1E5B-4305-B1DA-F2C94AD7C4CA}|Cafe Management System\\Cafe Management System.csproj|solutionrelative:cafe management system\\ui\\empmanagement.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C0787F6-1E5B-4305-B1DA-F2C94AD7C4CA}|Cafe Management System\\Cafe Management System.csproj|c:\\users\\user\\downloads\\cafe management system 1 1\\cafe management system\\cafe management system\\cafe management system.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{8C0787F6-1E5B-4305-B1DA-F2C94AD7C4CA}|Cafe Management System\\Cafe Management System.csproj|solutionrelative:cafe management system\\cafe management system.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C0787F6-1E5B-4305-B1DA-F2C94AD7C4CA}|Cafe Management System\\Cafe Management System.csproj|c:\\users\\user\\downloads\\cafe management system 1 1\\cafe management system\\cafe management system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C0787F6-1E5B-4305-B1DA-F2C94AD7C4CA}|Cafe Management System\\Cafe Management System.csproj|solutionrelative:cafe management system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C0787F6-1E5B-4305-B1DA-F2C94AD7C4CA}|Cafe Management System\\Cafe Management System.csproj|c:\\users\\user\\downloads\\cafe management system 1 1\\cafe management system\\cafe management system\\service\\interface\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C0787F6-1E5B-4305-B1DA-F2C94AD7C4CA}|Cafe Management System\\Cafe Management System.csproj|solutionrelative:cafe management system\\service\\interface\\iemployeeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C0787F6-1E5B-4305-B1DA-F2C94AD7C4CA}|Cafe Management System\\Cafe Management System.csproj|c:\\users\\user\\downloads\\cafe management system 1 1\\cafe management system\\cafe management system\\service\\implementation\\employeeserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C0787F6-1E5B-4305-B1DA-F2C94AD7C4CA}|Cafe Management System\\Cafe Management System.csproj|solutionrelative:cafe management system\\service\\implementation\\employeeserviceimpl.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C0787F6-1E5B-4305-B1DA-F2C94AD7C4CA}|Cafe Management System\\Cafe Management System.csproj|c:\\users\\user\\downloads\\cafe management system 1 1\\cafe management system\\cafe management system\\model\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C0787F6-1E5B-4305-B1DA-F2C94AD7C4CA}|Cafe Management System\\Cafe Management System.csproj|solutionrelative:cafe management system\\model\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C0787F6-1E5B-4305-B1DA-F2C94AD7C4CA}|Cafe Management System\\Cafe Management System.csproj|c:\\users\\user\\downloads\\cafe management system 1 1\\cafe management system\\cafe management system\\db connection\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C0787F6-1E5B-4305-B1DA-F2C94AD7C4CA}|Cafe Management System\\Cafe Management System.csproj|solutionrelative:cafe management system\\db connection\\dbconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Menu Management.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\Cafe Management System 1 1\\Cafe Management System\\Cafe Management System\\UI\\Menu Management.cs",
+              "RelativeDocumentMoniker": "Cafe Management System\\UI\\Menu Management.cs",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\Cafe Management System 1 1\\Cafe Management System\\Cafe Management System\\UI\\Menu Management.cs",
+              "RelativeToolTip": "Cafe Management System\\UI\\Menu Management.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-27T08:19:12.026Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Place Order.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\Cafe Management System 1 1\\Cafe Management System\\Cafe Management System\\Place Order.cs",
+              "RelativeDocumentMoniker": "Cafe Management System\\Place Order.cs",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\Cafe Management System 1 1\\Cafe Management System\\Cafe Management System\\Place Order.cs [Design]",
+              "RelativeToolTip": "Cafe Management System\\Place Order.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-21T14:09:15.403Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Menu Management.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\Cafe Management System 1 1\\Cafe Management System\\Cafe Management System\\UI\\Menu Management.cs",
+              "RelativeDocumentMoniker": "Cafe Management System\\UI\\Menu Management.cs",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\Cafe Management System 1 1\\Cafe Management System\\Cafe Management System\\UI\\Menu Management.cs [Design]",
+              "RelativeToolTip": "Cafe Management System\\UI\\Menu Management.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-21T13:19:18.088Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmpManagement.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\Cafe Management System 1 1\\Cafe Management System\\Cafe Management System\\UI\\EmpManagement.cs",
+              "RelativeDocumentMoniker": "Cafe Management System\\UI\\EmpManagement.cs",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\Cafe Management System 1 1\\Cafe Management System\\Cafe Management System\\UI\\EmpManagement.cs [Design]",
+              "RelativeToolTip": "Cafe Management System\\UI\\EmpManagement.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-21T13:16:59.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EmpManagement.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\Cafe Management System 1 1\\Cafe Management System\\Cafe Management System\\UI\\EmpManagement.Designer.cs",
+              "RelativeDocumentMoniker": "Cafe Management System\\UI\\EmpManagement.Designer.cs",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\Cafe Management System 1 1\\Cafe Management System\\Cafe Management System\\UI\\EmpManagement.Designer.cs",
+              "RelativeToolTip": "Cafe Management System\\UI\\EmpManagement.Designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-21T13:15:49.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Cafe Management System",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\Cafe Management System 1 1\\Cafe Management System\\Cafe Management System\\Cafe Management System.csproj",
+              "RelativeDocumentMoniker": "Cafe Management System\\Cafe Management System.csproj",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\Cafe Management System 1 1\\Cafe Management System\\Cafe Management System\\Cafe Management System.csproj",
+              "RelativeToolTip": "Cafe Management System\\Cafe Management System.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2024-09-21T13:16:41.439Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EmployeeServiceImpl.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\Cafe Management System 1 1\\Cafe Management System\\Cafe Management System\\Service\\Implementation\\EmployeeServiceImpl.cs",
+              "RelativeDocumentMoniker": "Cafe Management System\\Service\\Implementation\\EmployeeServiceImpl.cs",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\Cafe Management System 1 1\\Cafe Management System\\Cafe Management System\\Service\\Implementation\\EmployeeServiceImpl.cs",
+              "RelativeToolTip": "Cafe Management System\\Service\\Implementation\\EmployeeServiceImpl.cs",
+              "ViewState": "AQIAANMAAAAAAAAAAAAcwAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-20T15:39:57.965Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IEmployeeService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\Cafe Management System 1 1\\Cafe Management System\\Cafe Management System\\Service\\Interface\\IEmployeeService.cs",
+              "RelativeDocumentMoniker": "Cafe Management System\\Service\\Interface\\IEmployeeService.cs",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\Cafe Management System 1 1\\Cafe Management System\\Cafe Management System\\Service\\Interface\\IEmployeeService.cs",
+              "RelativeToolTip": "Cafe Management System\\Service\\Interface\\IEmployeeService.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABMAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-20T15:39:46.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\Cafe Management System 1 1\\Cafe Management System\\Cafe Management System\\Model\\Employee.cs",
+              "RelativeDocumentMoniker": "Cafe Management System\\Model\\Employee.cs",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\Cafe Management System 1 1\\Cafe Management System\\Cafe Management System\\Model\\Employee.cs",
+              "RelativeToolTip": "Cafe Management System\\Model\\Employee.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-20T15:39:27.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "DbConnection.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\Cafe Management System 1 1\\Cafe Management System\\Cafe Management System\\DB Connection\\DbConnection.cs",
+              "RelativeDocumentMoniker": "Cafe Management System\\DB Connection\\DbConnection.cs",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\Cafe Management System 1 1\\Cafe Management System\\Cafe Management System\\DB Connection\\DbConnection.cs",
+              "RelativeToolTip": "Cafe Management System\\DB Connection\\DbConnection.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABwAAAAyAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-20T15:39:05.919Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\Downloads\\Cafe Management System 1 1\\Cafe Management System\\Cafe Management System\\Program.cs",
+              "RelativeDocumentMoniker": "Cafe Management System\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\Downloads\\Cafe Management System 1 1\\Cafe Management System\\Cafe Management System\\Program.cs",
+              "RelativeToolTip": "Cafe Management System\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-09-20T13:45:18.942Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
